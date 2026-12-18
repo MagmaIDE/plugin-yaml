@@ -11,5 +11,4 @@
    :entry "main.janet"
    :languages ["yaml"]
    :extensions {"yaml" ["yaml" "yml"]}
-   :lsp {"yaml" {:single-file true}}
    :capabilities [:process-execution :editor-access]})
